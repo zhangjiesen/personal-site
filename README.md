@@ -2,6 +2,10 @@
 
 一个纯 HTML / CSS / JS 的单页个人网站，无任何依赖。苹果风格的排版与质感，支持深浅色、手机端自适应、滚动入场动画。
 
+**线上地址**：<https://zhangjiesen.github.io/personal-site/>
+
+仓库：<https://github.com/zhangjiesen/personal-site>
+
 ## 怎么打开
 
 直接双击 `index.html` 就能在浏览器里看。
